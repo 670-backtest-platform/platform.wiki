@@ -1,14 +1,21 @@
-factor pool:
+# factor pool:
+
 These elements are used to be passed to the "get_factor_table(keyword, file_path)"
 
 (I)
 1, file_path:  factor_cash_flow_statement
+
 ########
+
 Note that cash flow statements only have annual data
+
 ########
+
 2, keyword:
 net-income-loss
+
 total-depreciation-amortization-cash-flow
+
 other-non-cash-items
 total-non-cash-items
 change-in-accounts-receivable
